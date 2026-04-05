@@ -1,0 +1,9 @@
+[package]
+name = "zeroholdem-relay"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+zeroholdem-crypto = { path = "../zeroholdem-crypto" }
+hex = "0.4.3"

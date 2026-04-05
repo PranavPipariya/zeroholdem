@@ -1,0 +1,26 @@
+{
+  "name": "zk",
+  "version": "1.0.0",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "build:schnorr": "circom circuits/schnorr_verify.circom --r1cs --wasm --sym -o artifacts",
+    "build:cp": "circom circuits/cp_verify.circom --r1cs --wasm --sym -o artifacts",
+    "build:shuffle": "circom circuits/shuffle_verify.circom --r1cs --wasm --sym -o artifacts",
+    "build:all": "npm run build:schnorr && npm run build:cp && npm run build:shuffle",
+    "groth16:setup:schnorr": "bash scripts/setup_groth16.sh schnorr_verify 15",
+    "groth16:setup:cp": "bash scripts/setup_groth16.sh cp_verify 16",
+    "groth16:setup:shuffle": "bash scripts/setup_groth16.sh shuffle_verify 20",
+    "groth16:prove": "bash scripts/prove.sh",
+    "groth16:verify": "bash scripts/verify.sh"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "circomlib": "^2.0.5",
+    "circomlibjs": "^0.1.7",
+    "snarkjs": "^0.7.6"
+  }
+}

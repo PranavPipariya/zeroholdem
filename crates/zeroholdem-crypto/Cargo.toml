@@ -1,0 +1,18 @@
+[package]
+name = "zeroholdem-crypto"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+ark-ec = "0.5.0"
+ark-ed-on-bn254 = "0.5.0"
+ark-ff = "0.5.0"
+ark-serialize = "0.5.0"
+rand = "0.8.5"
+rand_chacha = "0.3.1"
+sha2 = "0.10.9"
+hex = "0.4.3"
+light-poseidon = "0.4.0"
+ark-bn254 = "0.5.0"
+num-bigint = "0.4"

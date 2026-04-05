@@ -1,0 +1,17 @@
+# Rust
+/target
+**/target
+Cargo.lock
+
+# Node
+node_modules
+apps/web/dist
+zk/artifacts
+zk/ptau
+
+# Cairo/Scarb
+contracts/target
+contracts/.snfoundry_cache
+
+# OS
+.DS_Store
